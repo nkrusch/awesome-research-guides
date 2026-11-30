@@ -81,7 +81,6 @@ Apart from books, the listed items are openly accessible.
 * [Making a technical poster](https://homes.cs.washington.edu/~mernst/advice/poster.html) - A list of things to consider while preparing and presenting a technical poster, with example posters.
 * [Ten simple rules for effective presentation slides](https://doi.org/10.1371/journal.pcbi.1009554) - A rule-based "checklist" for validating your slide design.
 * [The Elevator Pitch: Presenting Your Research in Conversation](https://graduateschool.nd.edu/assets/76988/elevator_pitch_8_28_2012.pdf) - Tips for crafting and delivering an elevator pitch in different situations.
-* [Will a Laser Pointer Show Up in a Screen Share?](https://light-tracer.com/laser-pointer-screen-share-zoom-teams/) - A retailer-published checklist for rehearsing remote audience pointer visibility, transitions between shared content, and recording playback before an online or hybrid talk.
 
 ## Software Artifact & Technical Guides
 
@@ -141,6 +140,7 @@ Apart from books, the listed items are openly accessible.
 * [Guide for the Tenure-Track Job Market in Computer/Information Sciences](https://shomir.net/tt_job_guide.html) - About seeking a faculty position for research-oriented tenure track positions in the United States.
 * [Master Government List of Federally Funded R&D Centers](https://ncses.nsf.gov/resource/master-gov-lists-ffrdc) - A list of all federally funded research & development centers in the United States, for locating research opportunities at national labs.
 * [Negotiating Your Job Offer(s) Inside & Outside Academia](https://raw.githubusercontent.com/nkrusch/awesome-research-guides/refs/heads/files/negotiating-your-job-offers.pdf) - Includes a list of various aspects that can be negotiated during a job offer.
+* [ProfScout Professor Directory](https://profscout.com/professors/directory) - Free lists of professors by field and country, with verified faculty marked, for finding potential research advisors.
 * [Strategies for Your Career at a National Laboratory](https://www.osti.gov/servlets/purl/1829249) - Career paths and strategies for working at national laboratories, advice by Carmen Pancerella.
 * [Strategies for seeking a job at a national lab](https://doi.org/10.2172/1659149) - Information and advice about working at national labs, from a 32-year career researcher at Los Alamos.
 * [Tips for Computer Science Faculty Applications](https://yisongyue.medium.com/checklist-of-tips-for-computer-science-faculty-applications-9fd2480649cc) - A guide with examples about how to prepare a faculty application package for computer science positions.
