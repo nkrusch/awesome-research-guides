@@ -41,6 +41,7 @@ Apart from books, the listed items are openly accessible.
 * [Peer Review & Publishing Ethics](#peer-review--publishing-ethics)
 * [Grants & Funding](#grants--funding)
 * [Research Job Search](#research-job-search)
+* [Event Organization](#event-organization)
 * [Meta Discussions](#meta-discussions)
 * [Books about Scientific Skills](#books-about-scientific-skills)
 * [Unwinding](#unwinding)
@@ -146,6 +147,11 @@ Apart from books, the listed items are openly accessible.
 * [Strategies for seeking a job at a national lab](https://doi.org/10.2172/1659149) - Information and advice about working at national labs, from a 32-year career researcher at Los Alamos.
 * [Tips for Computer Science Faculty Applications](https://yisongyue.medium.com/checklist-of-tips-for-computer-science-faculty-applications-9fd2480649cc) - A guide with examples about how to prepare a faculty application package for computer science positions.
 * [Tips on the Interview Process](https://www.cs.cmu.edu/~emigration/interview.pdf) - Tips about academic faculty interview process and how to prepare for interviews.
+
+## Event Organization
+
+* [Guide for AE Chairs](https://sysartifacts.github.io/chair-guide.html) - A list of artifact evaluation organization tasks, with tasks grouped by deadline.
+* [The Toronto Paper Matching System (TPMS)](https://torontopapermatching.org/webapp/profileBrowser/about_us/) - A paper matching system that helps conference chairs with the task of assigning papers to reviewers.
 
 ## Meta Discussions
 
