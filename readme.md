@@ -110,6 +110,7 @@ Apart from books, the listed items are openly accessible.
 * [Collusion rings threaten the integrity of computer science research](https://cacm.acm.org/opinion/collusion-rings-threaten-the-integrity-of-computer-science-research/) - Experiences discovering attempts to subvert the peer-review process.
 * [Cornell Food Researcher's Downfall Raises Larger Questions For Science](https://www.npr.org/sections/thesalt/2018/09/26/651849441/cornell-food-researchers-downfall-raises-larger-questions-for-science) - This should be the cautionary tale discussed in Research Methods 101 across many disciplines.
 * [Green, Gold, and Diamond Open Access](https://open-access.network/en/information/open-access-primers/green-and-gold) - A guide to understanding the different publication access models.
+* [Guide for Evaluators](https://sysartifacts.github.io/evaluator-guide.html) - A guide about the artifact evaluation process for artifact evaluators.
 * [How NOT to review a paper: the tools and techniques of the adversarial reviewer](https://doi.org/10.1145/1519103.1519122) - A delightful exposition about reviewing, from the perspective of the adversarial reviewer.
 * [Introduction to Research Metrics](https://libguides.urmc.rochester.edu/ResearchMetrics) - Explanation of research metrics like impact factor, h-index, g-index, and altmetrics.
 * [Low-CO2 research paper](https://tcs4f.org/low-co2-v1) - An initiative to advertise the low environmental impact of research work.
